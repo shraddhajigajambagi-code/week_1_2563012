@@ -25,15 +25,14 @@ def calculate():
         lbl_avg.config(text=f"Average Marks: {average:.2f}")
         lbl_grade.config(text=f"Grade: {grade}")
 
-    except ValueError:
-        messagebox.showerror("Error", "Please enter valid numbers")
+   # except ValueError:
+       #messagebox.showerror("Error", "Please enter valid numbers")
 
-# Create main window
 root = tk.Tk()
 root.title("Student Grade Calculator")
 root.geometry("350x300")
 
-# Labels and Entries
+
 tk.Label(root, text="Subject 1 Marks").pack()
 entry1 = tk.Entry(root)
 entry1.pack()
@@ -46,10 +45,10 @@ tk.Label(root, text="Subject 3 Marks").pack()
 entry3 = tk.Entry(root)
 entry3.pack()
 
-# Button
+
 tk.Button(root, text="Calculate", command=calculate).pack(pady=10)
 
-# Result Labels
+
 lbl_total = tk.Label(root, text="Total Marks:")
 lbl_total.pack()
 
@@ -59,5 +58,6 @@ lbl_avg.pack()
 lbl_grade = tk.Label(root, text="Grade:")
 lbl_grade.pack()
 
-# Run the application
+
 root.mainloop()
+
